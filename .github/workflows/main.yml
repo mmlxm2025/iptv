@@ -46,6 +46,7 @@ jobs:
         with:
           name: ${{ matrix.target }}
           path: target/${{ matrix.target }}/release/iptv
+          retention-days: 3
   build-windows:
     name: Build x86_64-pc-windows-gnu
     runs-on: windows-latest
@@ -71,3 +72,4 @@ jobs:
       with:
         name: x86_64-pc-windows-gnu
         path: target/x86_64-pc-windows-gnu/release/iptv.exe
+        retention-days: 3
